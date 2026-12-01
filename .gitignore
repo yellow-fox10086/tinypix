@@ -1,0 +1,21 @@
+# -*- coding: utf-8 -*-
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# 压缩产物
+compressed/
+out/
+out*/
+demo*/
+cmp_out/
+*.log
+
+# 编辑器 / 系统
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# 本地开发残留
+tests/_dev_*.py
